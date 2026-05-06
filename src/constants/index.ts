@@ -208,7 +208,6 @@ const projects = [
 				name: "Google Maps API",
 				color: "purple-text-gradient",
 			},
-			,
 
 		],
 		image: prooviaImg,
