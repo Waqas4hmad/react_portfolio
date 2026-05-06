@@ -1,6 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
-import { Home, Project } from './pages'
+import { Home, Project, Services } from './pages'
 
 
 export const App = () => {
@@ -8,6 +8,7 @@ export const App = () => {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/services" element={<Services />} />
         <Route path="/:id" element={<Project />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>

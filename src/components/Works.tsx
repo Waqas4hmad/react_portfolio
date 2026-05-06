@@ -17,7 +17,7 @@ interface ProjectCardProps {
     color: string;
   }[];
   image: string;
-  source_code_link: string;
+  source_code_link?: string;
   live_link?: string;
 }
 
